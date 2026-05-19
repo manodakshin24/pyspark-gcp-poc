@@ -66,3 +66,9 @@ Notes:
 If your Dataproc image uses a different Spark version, swap in the matching BigQuery connector jar.
 Make sure the BigQuery dataset social_media_ds already exists in the project.
 The cluster name and region must match the actual Dataproc cluster you created.
+
+## Data file
+
+`genz_social_media_usage_1M.csv` is not included in this repository due to GitHub's 100MB file size limit.
+
+The file is stored in GCS and accessed directly by the Spark job:
